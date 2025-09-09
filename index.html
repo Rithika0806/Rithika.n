@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Science in Modern Life - Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #2b6777;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #52ab98;
+      padding: 10px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav ul li {
+      margin: 5px 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+    main {
+      padding: 20px;
+    }
+    section {
+      margin-bottom: 30px;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #2b6777;
+      margin-bottom: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #2b6777;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Digital Portfolio</h1>
+    <p><strong>Student Name:</strong> Rithika N</p>
+    <p><strong>Register No:</strong> 2426J15</p>
+    <p><strong>Department:</strong> Information Technology</p>
+    <p><strong>College:</strong> KPR College of Arts Science and Research</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#problem">Problem Statement</a></li>
+      <li><a href="#overview">Project Overview</a></li>
+      <li><a href="#users">End Users</a></li>
+      <li><a href="#tools">Tools & Technologies</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#conclusion">Conclusion</a></li>
+      <li><a href="#github">GitHub</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="problem">
+      <h2>Problem Statement</h2>
+      <p>In today’s world, we generate enormous amounts of data every second. Organizations face challenges in storing, analyzing, and making decisions from this data. Without proper techniques, valuable insights remain hidden. There is a strong need for data-driven decision-making to improve efficiency, innovation, and everyday life.</p>
+    </section>
+
+    <section id="overview">
+      <h2>Project Overview</h2>
+      <p>This project explores how Data Science impacts modern life in various domains such as:</p>
+      <ul>
+        <li><strong>Healthcare</strong> – disease prediction, analysis, fraud detection.</li>
+        <li><strong>Education</strong> – personalized learning.</li>
+        <li><strong>Smart Cities</strong> – traffic management, energy optimization.</li>
+      </ul>
+      <p>It demonstrates the tools, methods, and models used to analyze real-world data and solve problems effectively.</p>
+    </section>
+
+    <section id="users">
+      <h2>End Users</h2>
+      <ul>
+        <li>Healthcare Professionals</li>
+        <li>Businesses & Enterprises</li>
+        <li>Government & Policy Makers</li>
+        <li>Students & Researchers</li>
+        <li>Common People</li>
+      </ul>
+    </section>
+
+    <section id="tools">
+      <h2>Tools & Techniques</h2>
+      <ul>
+        <li>Programming Languages: Python, R</li>
+        <li>Libraries: Pandas, NumPy, Matplotlib, Scikit-learn</li>
+        <li>ML Models: Regression, Classification, Clustering</li>
+        <li>Big Data Tools: Hadoop, Spark</li>
+        <li>Visualization Tools: Power BI, Tableau</li>
+        <li>Version Control: GitHub</li>
+      </ul>
+    </section>
+
+    <section id="features">
+      <h2>Features & Functionality</h2>
+      <ul>
+        <li>Data Collection</li>
+        <li>Data Cleaning & Preprocessing</li>
+        <li>Data Analysis</li>
+        <li>Prediction & Insights</li>
+        <li>Visualization</li>
+      </ul>
+    </section>
+
+    <section id="results">
+      <h2>Results & Screenshots</h2>
+      <p>[Add screenshots or charts here]</p>
+    </section>
+
+    <section id="conclusion">
+      <h2>Conclusion</h2>
+      <p>Data Science has become the backbone of decision-making in modern life. It enhances efficiency, accuracy, and innovation across industries. With continuous advancements in AI and ML, its impact will grow even further.</p>
+    </section>
+
+    <section id="github">
+      <h2>GitHub Link</h2>
+      <p><a href="#">Your GitHub Repository</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Rithika N | Data Science in Modern Life</p>
+  </footer>
+
+  <script>
+    // Smooth scroll for navigation
+    document.querySelectorAll("nav a").forEach(anchor => {
+      anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+
+    // Simple message on page load
+    window.onload = () => {
+      console.log("Portfolio Loaded Successfully!");
+    };
+  </script>
+</body>
+</html>
